@@ -1,4 +1,4 @@
-# Vector-RAG
+# Solins-RAG
 
 A vector based retrieval augmented pipeline designed to be added to various
 harnesses such as OpenCode, the DeepSeek harness, omp (oh my pi) and others.
@@ -148,4 +148,4 @@ PYTHONPATH=src python3 -m pytest tests -q
 embedder's determinism and normalisation, hybrid ranking with vector rank
 populated, keyword-only mode, empty namespaces, the sanitizer, and the MCP
 handler (initialise, tools/list, tools/call round trip, unknown tool, notification).
-# Solins-RAG
+
